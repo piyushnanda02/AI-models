@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    margin:0;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    background:#222;
+    padding:15px;
+    color:white;
+}
+
+.navbar a{
+    color:white;
+    margin-left:15px;
+    text-decoration:none;
+}
+
+.page{
+    padding:40px;
+}
